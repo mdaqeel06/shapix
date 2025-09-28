@@ -1,0 +1,25 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap");
+
+body {
+  --size: 10px;
+  --a: #333;
+  --b: #222;
+  background: conic-gradient(
+      var(--a) 25%,
+      var(--b) 0 50%,
+      var(--a) 0 75%,
+      var(--b) 0
+    )
+    0 0 / calc(var(--size) * 2) calc(var(--size) * 2);
+  color: #fff;
+  height: 100dvh;
+  display: grid;
+  place-items: center;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "DM Sans", sans-serif;
+}
